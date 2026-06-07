@@ -1,0 +1,60 @@
+{
+  "brand": "Manicure Bot Template",
+  "timezone": "Europe/Moscow",
+  "address": "Replace with your salon address",
+  "coordinates": {
+    "lat": null,
+    "lon": null
+  },
+  "slot_step_min": 30,
+  "cutoff_hours": 2,
+  "reminder_hours": [
+    24,
+    3
+  ],
+  "requisites": "Replace with your payment details",
+  "services": [
+    {
+      "name": "Classic manicure",
+      "duration_min": 60,
+      "price_rub": 1500,
+      "buffer_before": 0,
+      "buffer_after": 10,
+      "active": true
+    },
+    {
+      "name": "Manicure with gel polish",
+      "duration_min": 120,
+      "price_rub": 2500,
+      "buffer_before": 0,
+      "buffer_after": 15,
+      "active": true
+    }
+  ],
+  "working_hours": [
+    {
+      "weekday": 1,
+      "start": "10:00",
+      "end": "19:00",
+      "breaks": [
+        {
+          "start": "14:00",
+          "end": "15:00"
+        }
+      ]
+    },
+    {
+      "weekday": 3,
+      "start": "10:00",
+      "end": "19:00",
+      "breaks": []
+    },
+    {
+      "weekday": 5,
+      "start": "10:00",
+      "end": "19:00",
+      "breaks": []
+    }
+  ],
+  "blackouts": []
+}

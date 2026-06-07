@@ -1,0 +1,10 @@
+.env
+*.env
+bot/storage/*.db
+bot/storage/*.sqlite
+bot/storage/*.sqlite3
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
